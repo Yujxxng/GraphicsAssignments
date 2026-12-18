@@ -1,4 +1,4 @@
-#version 450 core
+﻿#version 450 core
 
 layout(location = 0) in vec2 aPosition;
 layout(location = 1) in vec3 aColor;
@@ -19,5 +19,5 @@ void main()
 
     // TODO A4.7a: map quad UV to the selected atlas region.
     // Hint: Apply uUvScale and uUvOffset to aUv with GLSL vec2 component-wise multiplication and addition.
-    vUv = aUv;
+    vUv = uUvOffset + aUv * uUvScale;
 }
